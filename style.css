@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    width: 100%;
+    height: 120px;
+}
+.navbar{
+    border-bottom: 1px solid silver;
+}
+.navbar .nav-element{
+    display: flex;
+    align-items: center;
+
+
+}
+.navbar .nav-element .logo{
+    width: 70%;
+    align-items: center;
+    padding-left: 50px;
+
+}
+.navbar .nav-element .logo img{
+    width: auto;
+    height: 80px;
+}
+.navbar .nav-element .menu{
+    padding-right: 70px;
+}
+.navbar .nav-element .menu ul{
+    list-style: none;
+    display: flex;
+
+}
+.navbar .nav-element .menu ul li{
+    padding: 20px;
+}
+.navbar .nav-element .menu ul li a{
+    text-decoration: none;
+    color: #000;
+    font-size: 18px;
+    transition: 0.3s;
+}
+.navbar .nav-element .menu ul li a:hover{
+    color: rgb(15, 225, 64);
+}
+.banner{
+    margin-top: 40px;
+}
+.banner .contener{
+    width: 50%;
+    margin: auto;
+    text-align: center;
+}
+.banner .contener h2{
+    font-size: 35px;
+    font-weight: 800;
+
+}
+.banner .contener h3{
+    font-size: 32px;
+    font-weight: 800;
+    color: #008aff;
+    margin-top: 5px;
+}
+.banner .contener p{
+    margin-top: 8px;
+    line-height: 24px;
+
+}
+.reviews{
+    margin-top: 50px;
+}
+.reviews .contener{
+    width: 50%;
+    margin: auto;
+    gap: 30px;
+    display: flex;
+}
+.reviews .contener .box1{
+    text-align: right;
+    width: 60%;
+}
+.reviews .contener .box1 h1{
+    color: rgb(251, 115, 99);
+    font-weight: 900;
+    font-size: 36px;
+}
+.reviews .contener .box1 p{
+    margin-top: 10px;
+    line-height: 25px;
+
+}
+.reviews .contener .box2{
+    width: 50%;
+    margin: auto;
+}
+.reviews .contener .box2 h2{
+    font-size: 37px;
+    letter-spacing: 2px;
+}
+.about{
+    margin-top: 100px !important;
+    width: 90%;
+    margin: 0 auto;
+    justify-content: center;
+}
+.about .card{
+    display: flex;
+    gap: 30px;
+}
+.about .card .item{
+    gap: 20px;
+    height: 410px;
+    border: 1px solid silver;
+    background-color: #fdebed;
+    padding: 25px;
+}
+.about .card .item img{
+    width: 300px;
+    height: 230px;
+    margin-left: 31px;
+}
+.about .card .item p{
+    margin-top: 20px;
+    line-height: 25px;
+}
+.footer{
+    margin-top: 100px;
+    background-color: cornflowerblue;
+    width: 100%;
+    padding: 15px 30px;
+    text-align: center;
+}
+.footer h2{
+    font-size: 16px;
+    padding: 15px 30px;
+    color: #9acafe;
+}
+.footer h2 a{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #fff;
+    font-weight: 900;
+}
